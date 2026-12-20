@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/project-house-hero.webp" alt="Android App Factory" width="100%" />
+  <img src="assets/project-house-ai-cover.webp" alt="Android App Factory" width="100%" />
 </p>
 
 # 🤖 Android App Factory
