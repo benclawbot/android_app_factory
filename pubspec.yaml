@@ -15,7 +15,7 @@ dependencies:
   path_provider: ^2.1.0
   window_manager: ^0.5.1
   provider: ^6.1.5
-  google_fonts: ^6.2.1
+  google_fonts: ^9.0.0
   flutter_highlight: ^0.7.0
   highlight: ^0.7.0
   url_launcher: ^6.3.1
